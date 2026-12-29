@@ -1,0 +1,8 @@
+# Direct dependencies; Python 3.12
+streamlit==1.69.0
+pandas==2.2.3
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+altair==6.4.0
+joblib==1.5.3
