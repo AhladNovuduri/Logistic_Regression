@@ -1,4 +1,4 @@
-# Loan Model Studio
+# Credit Decision Classifier
 
 A reproducible **logistic regression classification workbench** for exploring loan-related tabular data, fitting a preprocessing/model pipeline, evaluating held-out predictions, and experimenting with anonymous feature vectors.
 
@@ -97,7 +97,7 @@ The checked-in notebook is output-free and shares the production preprocessing/m
 ## Repository layout
 
 ```text
-loan-model-studio/
+Logistic_Regression/
 ├── app.py                       # Streamlit workbench
 ├── src/loan_model.py             # Shared validation, training, inference, evaluation
 ├── notebooks/logistic_regression.ipynb

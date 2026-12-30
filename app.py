@@ -1,4 +1,4 @@
-"""Loan Model Studio • Streamlit application."""
+"""Credit Decision Classifier • Streamlit application."""
 from pathlib import Path
 from dataclasses import asdict
 import json
@@ -20,7 +20,7 @@ from src.loan_model import (Config, FEATURES, NUMERIC, CATEGORICAL, LABELS, TARG
 BASE = Path(__file__).resolve().parent
 TEAL, BLUE, ORANGE, INK = "#087E83", "#426C9E", "#C87948", "#182B3D"
 PALETTE = ["#8CB1C6", "#087E83"]
-st.set_page_config(page_title="Loan Model Studio", page_icon="📊", layout="wide",
+st.set_page_config(page_title="Credit Decision Classifier", page_icon="📊", layout="wide",
                    initial_sidebar_state="expanded")
 st.markdown("""<style>
 .block-container {max-width: 1440px; padding-top: 2rem; padding-bottom: 3rem;}
@@ -128,7 +128,7 @@ cfg = run["config"]
 df = run["df"]
 
 with st.sidebar:
-    st.markdown("## Loan Model Studio")
+    st.markdown("## Credit Decision Classifier")
     st.caption("LOGISTIC REGRESSION WORKBENCH")
     view = st.radio("Workflow", ["Overview", "Data explorer", "Model training", "Evaluation",
         "Model interpretation", "Scenario lab", "Batch scoring", "Exports & guide"],

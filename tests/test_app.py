@@ -26,6 +26,7 @@ class AppTests(unittest.TestCase):
     def test_workflow(self):
         app = self.get_app()
         self.assertFalse(app.exception)
+        self.assertTrue(any("Credit Decision Classifier" in item.value for item in app.sidebar.markdown))
         for page in app.sidebar.radio[0].options:
             with self.subTest(page=page):
                 app.sidebar.radio[0].set_value(page).run()
