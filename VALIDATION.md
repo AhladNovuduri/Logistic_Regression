@@ -1,7 +1,9 @@
-# Loan Model Studio — validation report
+# Credit Decision Classifier — validation report
 
 **Build date:** 2026-12-29 (Asia/Kolkata)  
 **Status:** Local implementation and app checks pass; **not release-ready under all acceptance gates**. Full Jupyter kernel execution is blocked by the execution sandbox, remote CI has not run, and publication permissions/data rights require confirmation. The ZIP is suitable for local testing with the user's authorized CSV.
+
+This is the original local-build validation snapshot. The repository has since been published and the [initial GitHub Actions run](https://github.com/AhladNovuduri/Logistic_Regression/actions/runs/52586012176) passed, including synthetic fresh-kernel execution. Original source filenames are preserved for provenance.
 
 ## Source intake
 
@@ -80,12 +82,12 @@ The reproduction confusion matrix exactly matches the source notebook output; it
 
 ## Proposed GitHub release (pending approval)
 
-- Suggested repository name: `loan-model-studio` (existing target not assumed).
+- Project title: `Credit Decision Classifier`; published repository: `AhladNovuduri/Logistic_Regression`.
 - Description: Reproducible logistic regression research workbench with Streamlit exploration, evaluation, interpretation and experimental scoring.
 - Topics: `machine-learning`, `logistic-regression`, `streamlit`, `scikit-learn`, `data-science`, `classification`, `model-evaluation`.
 - Recommended visibility: **private** until rights and use restrictions are resolved.
 - Suggested meaningful commits: “Refactor shared loan classification pipeline and preserve Streamlit workbench”; “Add reproducible notebook, data contract and synthetic QA”; “Document held-out results and configure least-privilege CI”.
-- For an existing remote, use a new branch (e.g. `build/loan-model-studio`) and PR after user confirmation; never force-push or overwrite. Confirm owner/repo, intended branch, visibility, publication authorization, data/asset and code licenses. Verify CI on the remote before a release.
+- For an existing remote, use a new branch (e.g. `build/credit-decision-classifier`) and PR after user confirmation; never force-push or overwrite. Confirm owner/repo, intended branch, visibility, publication authorization, data/asset and code licenses. Verify CI on the remote before a release.
 
 ## References
 

@@ -1,1 +1,1 @@
-"""Loan Model Studio research pipeline."""
+"""Credit Decision Classifier research pipeline."""
